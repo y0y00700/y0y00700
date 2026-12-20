@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" role="img" aria-labelledby="title desc">
 <title id="title">프로그래머스 누적 문제 풀이 성장 기록</title>
-<desc id="desc">누적 22문제 · 기록 시작 이후 +21문제 · 47일 기록. 2026-11-02부터 2026-12-20까지 수집한 통계입니다. 날짜 사이 선은 관측값을 연결하며 미수집일의 풀이를 뜻하지 않습니다.</desc>
+<desc id="desc">누적 22문제 · 기록 시작 이후 +21문제 · 48일 기록. 2026-11-02부터 2026-12-21까지 수집한 통계입니다. 날짜 사이 선은 관측값을 연결하며 미수집일의 풀이를 뜻하지 않습니다.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;fill:#334155}.muted{fill:#64748b;font-size:12px}.tick{fill:#64748b;font-size:11px}</style>
 <rect x=".5" y=".5" width="719" height="369" rx="16" fill="#fff" stroke="#e2e8f0"/>
 <text x="32" y="38" font-size="20" font-weight="700">프로그래머스 성장 기록</text>
-<text x="32" y="65" font-size="14">누적 22문제 · 기록 시작 이후 +21문제 · 47일 기록</text>
+<text x="32" y="65" font-size="14">누적 22문제 · 기록 시작 이후 +21문제 · 48일 기록</text>
 <text x="32" y="91" class="muted">Score 1,111 · Skill 1 · Rank 157,674</text>
 <text x="32" y="120" class="muted">누적 풀이 수</text>
 <line x1="64" y1="280.00" x2="680" y2="280.00" stroke="#e2e8f0"/>
@@ -19,55 +19,56 @@
 <text x="52" y="172.00" text-anchor="end" class="tick">20</text>
 <line x1="64" y1="140.00" x2="680" y2="140.00" stroke="#e2e8f0"/>
 <text x="52" y="144.00" text-anchor="end" class="tick">25</text>
-<polyline points="64.00,274.40 76.83,274.40 89.67,268.80 102.50,257.60 115.33,252.00 128.17,246.40 141.00,246.40 166.67,235.20 179.50,229.60 192.33,229.60 205.17,224.00 218.00,224.00 230.83,224.00 243.67,224.00 256.50,218.40 269.33,218.40 282.17,218.40 295.00,218.40 307.83,218.40 320.67,218.40 333.50,218.40 346.33,218.40 359.17,218.40 372.00,212.80 384.83,201.60 397.67,201.60 410.50,196.00 423.33,196.00 436.17,190.40 449.00,184.80 474.67,179.20 487.50,179.20 500.33,179.20 513.17,179.20 526.00,179.20 538.83,156.80 551.67,156.80 564.50,156.80 577.33,156.80 590.17,156.80 603.00,156.80 615.83,156.80 628.67,156.80 641.50,156.80 654.33,156.80 667.17,156.80 680.00,156.80" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="64.00,274.40 76.57,274.40 89.14,268.80 101.71,257.60 114.29,252.00 126.86,246.40 139.43,246.40 164.57,235.20 177.14,229.60 189.71,229.60 202.29,224.00 214.86,224.00 227.43,224.00 240.00,224.00 252.57,218.40 265.14,218.40 277.71,218.40 290.29,218.40 302.86,218.40 315.43,218.40 328.00,218.40 340.57,218.40 353.14,218.40 365.71,212.80 378.29,201.60 390.86,201.60 403.43,196.00 416.00,196.00 428.57,190.40 441.14,184.80 466.29,179.20 478.86,179.20 491.43,179.20 504.00,179.20 516.57,179.20 529.14,156.80 541.71,156.80 554.29,156.80 566.86,156.80 579.43,156.80 592.00,156.80 604.57,156.80 617.14,156.80 629.71,156.80 642.29,156.80 654.86,156.80 667.43,156.80 680.00,156.80" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
 <circle cx="64.00" cy="274.40" r="3" fill="#2563eb"><title>2026-11-02: 1문제</title></circle>
-<circle cx="76.83" cy="274.40" r="3" fill="#2563eb"><title>2026-11-03: 1문제</title></circle>
-<circle cx="89.67" cy="268.80" r="3" fill="#2563eb"><title>2026-11-04: 2문제</title></circle>
-<circle cx="102.50" cy="257.60" r="3" fill="#2563eb"><title>2026-11-05: 4문제</title></circle>
-<circle cx="115.33" cy="252.00" r="3" fill="#2563eb"><title>2026-11-06: 5문제</title></circle>
-<circle cx="128.17" cy="246.40" r="3" fill="#2563eb"><title>2026-11-07: 6문제</title></circle>
-<circle cx="141.00" cy="246.40" r="3" fill="#2563eb"><title>2026-11-08: 6문제</title></circle>
-<circle cx="166.67" cy="235.20" r="3" fill="#2563eb"><title>2026-11-10: 8문제</title></circle>
-<circle cx="179.50" cy="229.60" r="3" fill="#2563eb"><title>2026-11-11: 9문제</title></circle>
-<circle cx="192.33" cy="229.60" r="3" fill="#2563eb"><title>2026-11-12: 9문제</title></circle>
-<circle cx="205.17" cy="224.00" r="3" fill="#2563eb"><title>2026-11-13: 10문제</title></circle>
-<circle cx="218.00" cy="224.00" r="3" fill="#2563eb"><title>2026-11-14: 10문제</title></circle>
-<circle cx="230.83" cy="224.00" r="3" fill="#2563eb"><title>2026-11-15: 10문제</title></circle>
-<circle cx="243.67" cy="224.00" r="3" fill="#2563eb"><title>2026-11-16: 10문제</title></circle>
-<circle cx="256.50" cy="218.40" r="3" fill="#2563eb"><title>2026-11-17: 11문제</title></circle>
-<circle cx="269.33" cy="218.40" r="3" fill="#2563eb"><title>2026-11-18: 11문제</title></circle>
-<circle cx="282.17" cy="218.40" r="3" fill="#2563eb"><title>2026-11-19: 11문제</title></circle>
-<circle cx="295.00" cy="218.40" r="3" fill="#2563eb"><title>2026-11-20: 11문제</title></circle>
-<circle cx="307.83" cy="218.40" r="3" fill="#2563eb"><title>2026-11-21: 11문제</title></circle>
-<circle cx="320.67" cy="218.40" r="3" fill="#2563eb"><title>2026-11-22: 11문제</title></circle>
-<circle cx="333.50" cy="218.40" r="3" fill="#2563eb"><title>2026-11-23: 11문제</title></circle>
-<circle cx="346.33" cy="218.40" r="3" fill="#2563eb"><title>2026-11-24: 11문제</title></circle>
-<circle cx="359.17" cy="218.40" r="3" fill="#2563eb"><title>2026-11-25: 11문제</title></circle>
-<circle cx="372.00" cy="212.80" r="3" fill="#2563eb"><title>2026-11-26: 12문제</title></circle>
-<circle cx="384.83" cy="201.60" r="3" fill="#2563eb"><title>2026-11-27: 14문제</title></circle>
-<circle cx="397.67" cy="201.60" r="3" fill="#2563eb"><title>2026-11-28: 14문제</title></circle>
-<circle cx="410.50" cy="196.00" r="3" fill="#2563eb"><title>2026-11-29: 15문제</title></circle>
-<circle cx="423.33" cy="196.00" r="3" fill="#2563eb"><title>2026-11-30: 15문제</title></circle>
-<circle cx="436.17" cy="190.40" r="3" fill="#2563eb"><title>2026-12-01: 16문제</title></circle>
-<circle cx="449.00" cy="184.80" r="3" fill="#2563eb"><title>2026-12-02: 17문제</title></circle>
-<circle cx="474.67" cy="179.20" r="3" fill="#2563eb"><title>2026-12-04: 18문제</title></circle>
-<circle cx="487.50" cy="179.20" r="3" fill="#2563eb"><title>2026-12-05: 18문제</title></circle>
-<circle cx="500.33" cy="179.20" r="3" fill="#2563eb"><title>2026-12-06: 18문제</title></circle>
-<circle cx="513.17" cy="179.20" r="3" fill="#2563eb"><title>2026-12-07: 18문제</title></circle>
-<circle cx="526.00" cy="179.20" r="3" fill="#2563eb"><title>2026-12-08: 18문제</title></circle>
-<circle cx="538.83" cy="156.80" r="3" fill="#2563eb"><title>2026-12-09: 22문제</title></circle>
-<circle cx="551.67" cy="156.80" r="3" fill="#2563eb"><title>2026-12-10: 22문제</title></circle>
-<circle cx="564.50" cy="156.80" r="3" fill="#2563eb"><title>2026-12-11: 22문제</title></circle>
-<circle cx="577.33" cy="156.80" r="3" fill="#2563eb"><title>2026-12-12: 22문제</title></circle>
-<circle cx="590.17" cy="156.80" r="3" fill="#2563eb"><title>2026-12-13: 22문제</title></circle>
-<circle cx="603.00" cy="156.80" r="3" fill="#2563eb"><title>2026-12-14: 22문제</title></circle>
-<circle cx="615.83" cy="156.80" r="3" fill="#2563eb"><title>2026-12-15: 22문제</title></circle>
-<circle cx="628.67" cy="156.80" r="3" fill="#2563eb"><title>2026-12-16: 22문제</title></circle>
-<circle cx="641.50" cy="156.80" r="3" fill="#2563eb"><title>2026-12-17: 22문제</title></circle>
-<circle cx="654.33" cy="156.80" r="3" fill="#2563eb"><title>2026-12-18: 22문제</title></circle>
-<circle cx="667.17" cy="156.80" r="3" fill="#2563eb"><title>2026-12-19: 22문제</title></circle>
-<circle cx="680.00" cy="156.80" r="3" fill="#2563eb"><title>2026-12-20: 22문제</title></circle>
+<circle cx="76.57" cy="274.40" r="3" fill="#2563eb"><title>2026-11-03: 1문제</title></circle>
+<circle cx="89.14" cy="268.80" r="3" fill="#2563eb"><title>2026-11-04: 2문제</title></circle>
+<circle cx="101.71" cy="257.60" r="3" fill="#2563eb"><title>2026-11-05: 4문제</title></circle>
+<circle cx="114.29" cy="252.00" r="3" fill="#2563eb"><title>2026-11-06: 5문제</title></circle>
+<circle cx="126.86" cy="246.40" r="3" fill="#2563eb"><title>2026-11-07: 6문제</title></circle>
+<circle cx="139.43" cy="246.40" r="3" fill="#2563eb"><title>2026-11-08: 6문제</title></circle>
+<circle cx="164.57" cy="235.20" r="3" fill="#2563eb"><title>2026-11-10: 8문제</title></circle>
+<circle cx="177.14" cy="229.60" r="3" fill="#2563eb"><title>2026-11-11: 9문제</title></circle>
+<circle cx="189.71" cy="229.60" r="3" fill="#2563eb"><title>2026-11-12: 9문제</title></circle>
+<circle cx="202.29" cy="224.00" r="3" fill="#2563eb"><title>2026-11-13: 10문제</title></circle>
+<circle cx="214.86" cy="224.00" r="3" fill="#2563eb"><title>2026-11-14: 10문제</title></circle>
+<circle cx="227.43" cy="224.00" r="3" fill="#2563eb"><title>2026-11-15: 10문제</title></circle>
+<circle cx="240.00" cy="224.00" r="3" fill="#2563eb"><title>2026-11-16: 10문제</title></circle>
+<circle cx="252.57" cy="218.40" r="3" fill="#2563eb"><title>2026-11-17: 11문제</title></circle>
+<circle cx="265.14" cy="218.40" r="3" fill="#2563eb"><title>2026-11-18: 11문제</title></circle>
+<circle cx="277.71" cy="218.40" r="3" fill="#2563eb"><title>2026-11-19: 11문제</title></circle>
+<circle cx="290.29" cy="218.40" r="3" fill="#2563eb"><title>2026-11-20: 11문제</title></circle>
+<circle cx="302.86" cy="218.40" r="3" fill="#2563eb"><title>2026-11-21: 11문제</title></circle>
+<circle cx="315.43" cy="218.40" r="3" fill="#2563eb"><title>2026-11-22: 11문제</title></circle>
+<circle cx="328.00" cy="218.40" r="3" fill="#2563eb"><title>2026-11-23: 11문제</title></circle>
+<circle cx="340.57" cy="218.40" r="3" fill="#2563eb"><title>2026-11-24: 11문제</title></circle>
+<circle cx="353.14" cy="218.40" r="3" fill="#2563eb"><title>2026-11-25: 11문제</title></circle>
+<circle cx="365.71" cy="212.80" r="3" fill="#2563eb"><title>2026-11-26: 12문제</title></circle>
+<circle cx="378.29" cy="201.60" r="3" fill="#2563eb"><title>2026-11-27: 14문제</title></circle>
+<circle cx="390.86" cy="201.60" r="3" fill="#2563eb"><title>2026-11-28: 14문제</title></circle>
+<circle cx="403.43" cy="196.00" r="3" fill="#2563eb"><title>2026-11-29: 15문제</title></circle>
+<circle cx="416.00" cy="196.00" r="3" fill="#2563eb"><title>2026-11-30: 15문제</title></circle>
+<circle cx="428.57" cy="190.40" r="3" fill="#2563eb"><title>2026-12-01: 16문제</title></circle>
+<circle cx="441.14" cy="184.80" r="3" fill="#2563eb"><title>2026-12-02: 17문제</title></circle>
+<circle cx="466.29" cy="179.20" r="3" fill="#2563eb"><title>2026-12-04: 18문제</title></circle>
+<circle cx="478.86" cy="179.20" r="3" fill="#2563eb"><title>2026-12-05: 18문제</title></circle>
+<circle cx="491.43" cy="179.20" r="3" fill="#2563eb"><title>2026-12-06: 18문제</title></circle>
+<circle cx="504.00" cy="179.20" r="3" fill="#2563eb"><title>2026-12-07: 18문제</title></circle>
+<circle cx="516.57" cy="179.20" r="3" fill="#2563eb"><title>2026-12-08: 18문제</title></circle>
+<circle cx="529.14" cy="156.80" r="3" fill="#2563eb"><title>2026-12-09: 22문제</title></circle>
+<circle cx="541.71" cy="156.80" r="3" fill="#2563eb"><title>2026-12-10: 22문제</title></circle>
+<circle cx="554.29" cy="156.80" r="3" fill="#2563eb"><title>2026-12-11: 22문제</title></circle>
+<circle cx="566.86" cy="156.80" r="3" fill="#2563eb"><title>2026-12-12: 22문제</title></circle>
+<circle cx="579.43" cy="156.80" r="3" fill="#2563eb"><title>2026-12-13: 22문제</title></circle>
+<circle cx="592.00" cy="156.80" r="3" fill="#2563eb"><title>2026-12-14: 22문제</title></circle>
+<circle cx="604.57" cy="156.80" r="3" fill="#2563eb"><title>2026-12-15: 22문제</title></circle>
+<circle cx="617.14" cy="156.80" r="3" fill="#2563eb"><title>2026-12-16: 22문제</title></circle>
+<circle cx="629.71" cy="156.80" r="3" fill="#2563eb"><title>2026-12-17: 22문제</title></circle>
+<circle cx="642.29" cy="156.80" r="3" fill="#2563eb"><title>2026-12-18: 22문제</title></circle>
+<circle cx="654.86" cy="156.80" r="3" fill="#2563eb"><title>2026-12-19: 22문제</title></circle>
+<circle cx="667.43" cy="156.80" r="3" fill="#2563eb"><title>2026-12-20: 22문제</title></circle>
+<circle cx="680.00" cy="156.80" r="3" fill="#2563eb"><title>2026-12-21: 22문제</title></circle>
 <text x="64" y="306" class="tick">2026-11-02</text>
-<text x="680" y="306" text-anchor="end" class="tick">2026-12-20</text>
-<text x="32" y="346" class="muted">마지막 수집 2026-12-20 04:07 KST · 공개 배지에서 수집한 값</text>
+<text x="680" y="306" text-anchor="end" class="tick">2026-12-21</text>
+<text x="32" y="346" class="muted">마지막 수집 2026-12-21 04:20 KST · 공개 배지에서 수집한 값</text>
 </svg>
